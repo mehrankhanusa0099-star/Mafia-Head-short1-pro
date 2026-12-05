@@ -1,17 +1,28 @@
-MAFIA HEADSHOT PRO
+<!-- MAFIA KHAN 804 - SENSITIVITY SETTINGS -->
+<div style="background:black; color:white; padding:15px; border:2px solid red; border-radius:15px; text-align:center; font-family:Arial;">
+  <h2 style="color:red;">🔥 MAFIA KHAN 804 🔥</h2>
+  <p>UID: 19119632257</p>
+  <h3>REALME NOTE 60X SENSITIVITY</h3>
 
-Files:
-- index.html: website app
-- manifest.webmanifest: installable web app metadata
-- sw.js: offline cache service worker
-- icon.svg: app icon
+  <p><b>General:</b> 200</p>
+  <p><b>Red Dot:</b> 200</p>
+  <p><b>2x Scope:</b> 190</p>
+  <p><b>4x Scope:</b> 180</p>
+  <p><b>Sniper Scope:</b> 170</p>
+  <p><b>Free Look:</b> 180</p>
 
-To use:
-1. Upload all files together to an HTTPS static host (for example GitHub Pages or Netlify).
-2. Open the published HTTPS website in Chrome on Android.
-3. Use Chrome menu > Add to Home screen (or Install app if shown).
+  <h3 style="color:yellow;">DPI SETTING</h3>
+  <p><b>DPI:</b> 700 - 800</p>
+  <p><b>Pointer Speed:</b> Max</p>
 
-Important:
-- Service workers and install prompts require HTTPS (localhost also works for testing).
-- This is a settings guide only. It does not hack or modify Free Fire.
-- The sensitivity numbers are suggested starting points, not guaranteed results.
+  <button onclick="copySens()" style="background:red; color:white; padding:10px 20px; border:none; border-radius:10px; font-size:16px;">COPY SENSITIVITY</button>
+  <p id="done"></p>
+</div>
+
+<script>
+function copySens(){
+  let text = "Mafia Khan 804 Sensitivity - General 200, Red Dot 200, 2x 190, 4x 180, Sniper 170, Free Look 180, DPI 700";
+  navigator.clipboard.writeText(text);
+  document.getElementById("done").innerText = "Copy Ho Gaya! Ab Free Fire me Paste Karo 🔥";
+}
+</script>

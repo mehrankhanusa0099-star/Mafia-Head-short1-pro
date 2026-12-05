@@ -1,55 +1,28 @@
-<!doctype html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MAFIA SENSITIVITY - REALME NOTE 60X</title>
-<style>
-body{background:black;color:white;text-align:center;font-family:Arial;margin:0;padding:10px}
-h1{color:yellow}
-.box{background:#1a1a1a;border:2px solid red;border-radius:15px;padding:15px;margin:12px;text-align:left}
-.box h2{color:#ff3333;margin:0 0 10px 0}
-p{font-size:18px;margin:8px 0}
-b{color:yellow;font-size:20px}
-button{background:red;color:white;padding:15px 30px;font-size:20px;border:none;border-radius:15px;margin:10px}
-a{display:block;background:#333;color:white;padding:12px;margin:15px;border-radius:10px;text-decoration:none}
-.copy{background:green}
-</style>
-</head>
-<body>
-<h1>🎯 MAFIA SENSITIVITY 🎯</h1>
-<p>REALME NOTE 60X | HEADSHOT KING SETTING</p>
+<!-- MAFIA KHAN 804 - SENSITIVITY SETTINGS -->
+<div style="background:black; color:white; padding:15px; border:2px solid red; border-radius:15px; text-align:center; font-family:Arial;">
+  <h2 style="color:red;">🔥 MAFIA KHAN 804 🔥</h2>
+  <p>UID: 19119632257</p>
+  <h3>REALME NOTE 60X SENSITIVITY</h3>
 
-<div class="box"><h2>🔥 FREE FIRE SENSITIVITY</h2>
-<p>General: <b>200</b></p>
-<p>Red Dot: <b>100</b></p>
-<p>2X Scope: <b>100</b></p>
-<p>4X Scope: <b>95</b></p>
-<p>Sniper Scope: <b>80</b></p>
-<p>Free Look: <b>100</b></p>
+  <p><b>General:</b> 200</p>
+  <p><b>Red Dot:</b> 200</p>
+  <p><b>2x Scope:</b> 190</p>
+  <p><b>4x Scope:</b> 180</p>
+  <p><b>Sniper Scope:</b> 170</p>
+  <p><b>Free Look:</b> 180</p>
+
+  <h3 style="color:yellow;">DPI SETTING</h3>
+  <p><b>DPI:</b> 700 - 800</p>
+  <p><b>Pointer Speed:</b> Max</p>
+
+  <button onclick="copySens()" style="background:red; color:white; padding:10px 20px; border:none; border-radius:10px; font-size:16px;">COPY SENSITIVITY</button>
+  <p id="done"></p>
 </div>
 
-<div class="box"><h2>📱 DPI SETTING</h2>
-<p>DPI: <b>650</b></p>
-<p>Custom DPI: <b>600 - 700</b></p>
-<p>Phone me ja kar: Settings > About > Build Number 7 baar dabao > Developer Options > Smallest Width = <b>650</b></p>
-</div>
-
-<div class="box"><h2>⚙️ GYRO / AIM</h2>
-<p>Gyro: <b>ON - 100</b></p>
-<p>Aim Precision: <b>Default</b></p>
-<p>Left Fire Button: <b>ON - Size 55</b></p>
-<p>Drag Headshot: <b>ON - Fast Flick Up</b></p>
-</div>
-
-<div class="box"><h2>💡 PRO TIP</h2>
-<p>1. Training Ground me 10 min practice karo</p>
-<p>2. Fire button ko thora upar kheencho, headshot lagega</p>
-<p>3. DPI 650 se zyada mat karna, game lag hoga</p>
-</div>
-
-<button onclick="alert('Copy ho gaya! Ab Free Fire me ja kar ye setting lagao!')">📋 COPY SETTING</button>
-<br>
-<a href="freefire.html">🎮 HEADSHOT GAME KHELO</a>
-<a href="index.html">⬅️ BACK TO HOME</a>
-</body>
-</html>
+<script>
+function copySens(){
+  let text = "Mafia Khan 804 Sensitivity - General 200, Red Dot 200, 2x 190, 4x 180, Sniper 170, Free Look 180, DPI 700";
+  navigator.clipboard.writeText(text);
+  document.getElementById("done").innerText = "Copy Ho Gaya! Ab Free Fire me Paste Karo 🔥";
+}
+</script>
